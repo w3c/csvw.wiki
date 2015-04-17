@@ -49,9 +49,11 @@ To provide the necessary information the following simple metadata could be made
 ```
 {
     "@context": "http://www.w3.org/ns/csvw",
+     "null": "",
      "tableSchema": {
          "url" : "http://foo.example/DB/People",
-         "aboutUrl" : "http://foo.example/DB/People/ID={_row}",
+         "aboutUrl" : "http://foo.example/DB/People/ID={ID}",
+         "propertyUrl" : "http://foo.example/DB/People#{_name}",
          "columns": [{
             "name": "ID",
             "datatype" : "integer"

@@ -56,9 +56,11 @@ A minimal metadata for that case can be:
 ```
 {
     "@context": "http://www.w3.org/ns/csvw",
+    "null": "",
     "resources" : [{
       "url": "http://foo.example/DB/People",
       "aboutUrl" : "http://foo.example/DB/People/ID={_row}",
+      "propertyUrl" : "http://foo.example/DB/People#{_name}",
       "tableSchema": {
         "columns": [{
           "name": "ID",
@@ -69,15 +71,15 @@ A minimal metadata for that case can be:
           "name": "addr",
           "datatype": "integer"
         }, {
-          "name": "type",
+          "name": "ref",
           "virtual": "true",
-          "propertyUrl": "http://foo.example/DB/People/ref-addr",
+          "propertyUrl": "http://foo.example/DB/People#ref-addr",
           "valueUrl" : "http://foo.example/DB/Addresses/ID={addr}"
         }, {
           "name": "type",
           "virtual": "true",
           "propertyUrl": "rdf:type",
-          "valueUrl" : "People"
+          "valueUrl" : "http://foo.example/DB/People"
         }],
       }
     }, {

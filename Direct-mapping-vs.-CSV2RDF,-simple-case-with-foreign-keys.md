@@ -25,16 +25,16 @@ Using these information, the result of the Direct Mapping is something like:
 
 ```
 <http://foo.example/DB/People/ID=7> rdf:type <http://foo.example/DB/People>;
-    <http://foo.example/DB/People/#ID> 7;
-    <http://foo.example/DB/People/#fname> "Bob";
-    <http://foo.example/DB/People/#addr> 18;
-    <http://foo.example/DB/People/#ref-addr> <http://foo.example/DB/Addresses/ID=18>
+    <http://foo.example/DB/People#ID> 7;
+    <http://foo.example/DB/People#fname> "Bob";
+    <http://foo.example/DB/People#addr> 18;
+    <http://foo.example/DB/People#ref-addr> <http://foo.example/DB/Addresses/ID=18>
     .
 
 <http://foo.example/DB/Addresses/ID=18> rdf:type <http://foo.example/DB/Addresses>.
-    <http://foo.example/DB/Addresses/#ID> 18.
-    <http://foo.example/DB/Addresses/#city> "Cambridge".
-    <http://foo.example/DB/Addresses/#addr> "MA"
+    <http://foo.example/DB/Addresses#ID> 18.
+    <http://foo.example/DB/Addresses#city> "Cambridge".
+    <http://foo.example/DB/Addresses#addr> "MA"
     .
 ```
 
@@ -44,7 +44,7 @@ Compared to the [simple case](https://github.com/w3c/csvw/wiki/Direct-mapping-vs
 
 ```
 <http://foo.example/DB/People/ID=7> 
-   <http://foo.example/DB/People/#addr> <http://foo.example/DB/Addresses/ID=18>
+   <http://foo.example/DB/People#addr> <http://foo.example/DB/Addresses/ID=18>
 ```
 
 which links the two tables. 
@@ -85,6 +85,7 @@ A minimal metadata for that case can be:
     }, {
       "url": "http://foo.example/DB/Addresses",
       "aboutUrl" : "http://foo.example/DB/Addresses/ID={_row}",
+      "propertyUrl" : "http://foo.example/DB/Addresses#{_name}",
       "tableSchema": [{
         "columns": [{
           "name": "ID",
@@ -93,6 +94,11 @@ A minimal metadata for that case can be:
           "name": "city",
         }, {
           "name": "state",
+        }, {
+          "name": "type",
+          "virtual": true,
+          "propertyUrl": "rdf:type",
+          "valueUrl" : "http://foo.example/DB/Addresses"
         }],
     }]
 }

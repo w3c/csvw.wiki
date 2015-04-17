@@ -2,7 +2,7 @@ For reference: [charter of the CSVW Working Group](http://www.w3.org/2013/05/lcs
 
 ## Mapping to XML
 
-The charter includes a mapping of the CSV data onto JSON, RDF, and XML. The Working Group has produced the [CSV to JSON Mapping (CSV2JSON)](http://www.w3.org/TR/csv2json/) and the [CSV to RDF Mapping (CSV2RDF)](http://www.w3.org/TR/csv2rdf/) documents, but no XML mapping has been defined. Although the Working Group has repeatedly contacted experts from the XML community to join the work, that led to no results. As a consequence, with the lack of the right persons on the group (which seemed to suggest a lack of interest in the area) that work has been abandoned. 
+The charter includes a mapping of the CSV data onto JSON, RDF, and XML. The Working Group has produced the [CSV to JSON Mapping (CSV2JSON)](http://www.w3.org/TR/csv2json/) and the [CSV to RDF Mapping (CSV2RDF)](http://www.w3.org/TR/csv2rdf/) documents, but no XML mapping has been defined. Although the Working Group has repeatedly contacted experts from the XML community to join the work, that led to no results. As a consequence, with the lack of the right persons on the group (which seemed to suggest a lack of interest in the area) that work is not being proposed for W3C's Recommendation track. 
 
 ## Relationships to the Path expressions to CSV
 

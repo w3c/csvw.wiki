@@ -60,7 +60,6 @@ A minimal metadata for that case can be:
     "resources" : [{
       "url": "http://foo.example/DB/People",
       "aboutUrl" : "http://foo.example/DB/People/ID={_row}",
-      "propertyUrl" : "http://foo.example/DB/People#{_name}",
       "tableSchema": {
         "columns": [{
           "name": "ID",
@@ -85,7 +84,6 @@ A minimal metadata for that case can be:
     }, {
       "url": "http://foo.example/DB/Addresses",
       "aboutUrl" : "http://foo.example/DB/Addresses/ID={_row}",
-      "propertyUrl" : "http://foo.example/DB/Addresses#{_name}",
       "tableSchema": [{
         "columns": [{
           "name": "ID",

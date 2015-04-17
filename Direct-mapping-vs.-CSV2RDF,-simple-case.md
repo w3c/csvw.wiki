@@ -50,6 +50,7 @@ To provide the necessary information the following simple metadata could be made
 {
     "@context": "http://www.w3.org/ns/csvw",
      "tableSchema": {
+         "url" : "http://foo.example/DB/People",
          "aboutUrl" : "http://foo.example/DB/People/ID={_row}",
          "columns": [{
             "name": "ID",

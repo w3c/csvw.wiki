@@ -1,1 +1,1 @@
-Welcome to the csvw wiki!
+Wiki for the CSVW Working Group

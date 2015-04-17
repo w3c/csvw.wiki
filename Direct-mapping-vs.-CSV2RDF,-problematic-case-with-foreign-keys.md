@@ -1,7 +1,7 @@
 ## 
 
 
-Consider three simple tables, called `People`, `Addresses`, and `Departments` respectively (see the [original example in the Direct Mapping document](http://www.w3.org/TR/rdb-direct-mapping/#fk-candidate):
+Consider three simple tables, called `People`, `Addresses`, and `Departments` respectively (see the [original example in the Direct Mapping document](http://www.w3.org/TR/rdb-direct-mapping/#fk-candidate)):
 
 ID | fname | addr | deptName   | deptCity
 ---|-------|------|------------|---------

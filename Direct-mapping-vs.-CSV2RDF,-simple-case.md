@@ -1,4 +1,4 @@
-Consider the simple table, called `People`:
+Consider a simple table, called `People`:
 
 ID | fname | addr
 ---|-------|-----

@@ -45,7 +45,8 @@ Where ``http://foo.example/DB/`` is the URL for the database that contains the `
 Compared to the [simple case](https://github.com/w3c/csvw/wiki/Direct-mapping-vs.-CSV2RDF,-simple-case) the difference is in 
 
 ```
-<http://foo.example/DB/People/ID=7> <http://foo.example/DB/People/#addr> <http://foo.example/DB/Addresses/ID=18>
+<http://foo.example/DB/People/ID=7> 
+   <http://foo.example/DB/People/#addr> <http://foo.example/DB/Addresses/ID=18>
 ```
 
 which links the two tables. Note that the subject of that triple can be generated *knowing* what the (common) subject is in the second block of triples. That is indeed known because the whole database, i.e., all tables are (obviously) at disposal in parallel.

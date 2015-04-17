@@ -16,9 +16,10 @@ Using these information, the result of the Direct Mapping is something like:
 
 ```
 <http://foo.example/DB/People/ID=7> rdf:type <http://foo.example/DB/People>.
-<http://foo.example/DB/People/ID=7> <http://foo.example/DB/People/#ID> 7.
-<http://foo.example/DB/People/ID=7> <http://foo.example/DB/People/#fname> "Bob".
-<http://foo.example/DB/People/ID=7> <http://foo.example/DB/People/#addr> 18.
+    <http://foo.example/DB/People/#ID> 7;
+    <http://foo.example/DB/People/#fname> "Bob";
+    <http://foo.example/DB/People/#addr> 18
+    .
 ```
 
 Where ``http://foo.example/DB/`` is the URL for the database that contains the `People` table.
@@ -28,18 +29,18 @@ Where ``http://foo.example/DB/`` is the URL for the database that contains the `
 If the only information the CSV2RDF processor has is just the CSV file (i.e., the only available metadata is the first row, providing names for the columns) the output of the conversion is as follows (where for the sake of comparison, we consider `http://foo.example/DB/People` to be the URL for the file):
 
 ```
-[ 
-	<http://foo.example/DB/People/#ID> "7",
-	<http://foo.example/DB/People/#fname> "Bob",
+[]
+	<http://foo.example/DB/People/#ID> "7";
+	<http://foo.example/DB/People/#fname> "Bob";
 	<http://foo.example/DB/People/#addr> "18"
-]
+    .
 ```
 
 Comparing the two conversion results:
 
-* CSV2RDF does not have the information that the first column provides unique identifiers for the rows (i.e., that it is a primary key); consequently, blank nodes must be used for the rows
+* CSV2RDF does not have the information that the first column provides unique identifiers for the rows (i.e., that it is a primary key); consequently, a blank node must be used for the common row subject
 * CSV2RDF does not have information on the data types and, therefore, cannot presume that the first and the third columns contain integers 
-* in general, there is no reason to use the URL for the table as a class for typing. That could lead to semantically incorrect situations.
+* in general, there is no reason to use the URL for the table as a class for typing. That could lead to semantically incorrect situations
 
 ## CSV case with a simple metadata
 

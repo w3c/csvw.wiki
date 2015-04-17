@@ -8,8 +8,6 @@ ID | city  | state
 ---|-------|-----
 18  | Cambridge | MA
 
-
-
 ## RDB case
 
 A relational table always has a schema, that the RDF Direct Mapping makes use of. In this example, the schema may define that:
@@ -49,12 +47,11 @@ Compared to the [simple case](https://github.com/w3c/csvw/wiki/Direct-mapping-vs
    <http://foo.example/DB/People/#addr> <http://foo.example/DB/Addresses/ID=18>
 ```
 
-which links the two tables. Note that the subject of that triple can be generated *knowing* what the (common) subject is in the second block of triples. That is indeed known because the whole database, i.e., all tables are (obviously) at disposal in parallel.
-
+which links the two tables. 
 
 ## CSV case with a simple metadata
 
-A reasonable metadata for the case above could be:
+A minimal metadata for that case can be:
 
 ```
 {
@@ -99,4 +96,4 @@ A reasonable metadata for the case above could be:
 }
 ```
 
-Using this metadata, the output of the CSV2RDF processor will be identical to the one produced by the RDF Direct Mapping. (Note that he CSV metadata can also provide information on foreign keys but for *validation* purposes only.)
+Using this metadata, the output of the CSV2RDF processor will be identical to the one produced by the RDF Direct Mapping. (Note that he CSV Metadata can also provide information on foreign keys but for *validation* purposes only.)

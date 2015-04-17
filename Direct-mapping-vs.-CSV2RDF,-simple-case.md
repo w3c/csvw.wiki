@@ -30,9 +30,9 @@ If the only information the CSV2RDF processor has is just the CSV file (i.e., th
 
 ```
 []
-	<http://foo.example/DB/People/#ID> "7";
-	<http://foo.example/DB/People/#fname> "Bob";
-	<http://foo.example/DB/People/#addr> "18"
+	<http://foo.example/DB/People#ID> "7";
+	<http://foo.example/DB/People#fname> "Bob";
+	<http://foo.example/DB/People#addr> "18"
     .
 ```
 
@@ -53,7 +53,6 @@ To provide the necessary information the following simple metadata could be made
      "tableSchema": {
          "url" : "http://foo.example/DB/People",
          "aboutUrl" : "http://foo.example/DB/People/ID={ID}",
-         "propertyUrl" : "http://foo.example/DB/People#{_name}",
          "columns": [{
             "name": "ID",
             "datatype" : "integer"

@@ -1,5 +1,3 @@
-## 
-
 
 Consider three simple tables, called `People`, `Addresses`, and `Departments` respectively (see the [original example in the Direct Mapping document](http://www.w3.org/TR/rdb-direct-mapping/#fk-candidate)):
 
@@ -62,7 +60,7 @@ The generated RDF Graph is as follows:
     .
 ```
 
-The major difference, compared to the [simpler example with foreign keys](https://github.com/w3c/csvw/wiki/Direct-mapping-vs.-CSV2RDF,-simple-case-with-foreign-keys) is the usage of the unique keys. To generate the right object URI in the RDF graph (i.e., `http://foo.example/DB/Department/ID=23`) the RDF Direct Mapping processor has to find that unique key combination in the target table (`Addresses`) and, using that combination, has to establish the subject for that specific row (`http://foo.example/DB/Departments/ID=18`) which can then be used as an object URL. This can be done because the RDF Direct Mapping processor has access to several tables within the same Relation Database. That means that, if these tables are related through foreign and unique candidate keys, it is straightforward to access all the tables in parallel and set up relationships among them to generate the triples.
+The major difference, compared to the [simpler example with foreign keys](https://github.com/w3c/csvw/wiki/Direct-mapping-vs.-CSV2RDF,-simple-case-with-foreign-keys) is the usage of the unique keys. To generate the right object URI in the RDF graph (i.e., `http://foo.example/DB/Department/ID=23`) the RDF Direct Mapping processor has to find that unique key combination in the target table (`Addresses`) and, using that combination, has to establish the subject for that specific row (`http://foo.example/DB/Departments/ID=18`) which can then be used as an object URL. This can be done because the RDF Direct Mapping processor has access to several tables within the same Relation Database. If these tables are related through foreign and unique candidate keys, it is therefore straightforward to access all the tables in parallel and establish the relationships to generate the triples.
 
-However, this combination *cannot* be handled in the CSVW Metadata. The situation for CSV files is, however, different: CSV tables are typically single and, potentially, very large files, meaning that a CSV processor *cannot* be expected to handle several CSV tables in parallel.  That is the reason why the Metadata specification does not introduce features that would force to access several tables randomly; this also means that such an RDF mapping cannot be reproduced in CSV2RDF.  
+However, this combination *cannot* be handled in the CSVW Metadata. The situation for CSV files is indeed different: CSV tables are typically single and, potentially, very large files, meaning that a CSV processor *cannot* be expected to handle several CSV tables in parallel.  That is the reason why the Metadata specification does not introduce features that would force to access several tables randomly; this also means that such an RDF mapping cannot be reproduced in CSV2RDF.  
 

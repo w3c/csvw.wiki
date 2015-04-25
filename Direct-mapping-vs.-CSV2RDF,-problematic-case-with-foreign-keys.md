@@ -11,9 +11,9 @@ ID | city      | state
 18 | Cambridge | MA
 
 
-ID | name       | city      | manager
----|------------|-----------|--------
-23 | accounting | Cambridge |	8
+ID | name       | city      
+---|------------|-----------
+23 | accounting | Cambridge
 
 A relational table always has a schema, that the RDF Direct Mapping makes use of. In this example, the schema defines that:
 

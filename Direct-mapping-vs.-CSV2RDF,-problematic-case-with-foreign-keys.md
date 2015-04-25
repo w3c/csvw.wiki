@@ -28,7 +28,6 @@ A relational table always has a schema, that the RDF Direct Mapping makes use of
    * `ID` is  primary key in the table, and the cells are integers
    * both the `city` and `state` columns contain strings
    * both the `name` and `city` columns are strings
-   * manager is an integer
 * The `addr` column in the `People` table contains foreign keys that references the `ID` field of the `Addresses` table.
 * The `deptName` and `deptCity` in the `People` table contain *joint* foreign keys referencing *candidate keys*  for the `name` and `city` *pair* of the `Department` table *as unique keys*
 
